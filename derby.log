@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Fri Oct 03 01:41:44 IST 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-0199-a68d-549f-0000136831f0 
+on database directory C:\Users\Ashok\PycharmProjects\metastore_db with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@6f94fa3e 
+Loaded from file:/C:/Users/pspark_installtion/spark-4.0.1-bin-hadoop3/jars/derby-10.16.1.1.jar
+java.vendor=Oracle Corporation
+java.runtime.version=17.0.12+8-LTS-286
+user.dir=C:\Users\Ashok\PycharmProjects
+os.name=Windows 10
+os.arch=amd64
+os.version=10.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
